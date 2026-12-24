@@ -1,5 +1,28 @@
 # Changelog
 
+## [0.8.23](https://github.com/kindlingai/tessera/compare/v0.8.22...v0.8.23) (2026-12-24)
+
+
+### Features
+
+* **device-grid:** zero-copy SHM P2P fallback and VRAM-staged CE collectives ([#4372](https://github.com/kindlingai/tessera/issues/4372)) ([1f3ab18](https://github.com/kindlingai/tessera/commit/1f3ab181efd99ee7815ba06d5ef0a2006313c76b))
+* **mtp:** support GLM-5.4 glm_loop native MTP layer 78 ([#4369](https://github.com/kindlingai/tessera/issues/4369)) ([81a95f1](https://github.com/kindlingai/tessera/commit/81a95f116e12a13824c85e52839b99de2727db9a))
+* **p2p:** add single-kernel SM-store I8 G=128 wire codec ([#4168](https://github.com/kindlingai/tessera/issues/4168)) ([53c5f9b](https://github.com/kindlingai/tessera/commit/53c5f9ba7909925ed9001baf4b2321e2f8da82db))
+
+
+### Bug Fixes
+
+* **chat:** stream whitespace-prefixed tool openers and alt think patterns ([#4371](https://github.com/kindlingai/tessera/issues/4371)) ([ed575ed](https://github.com/kindlingai/tessera/commit/ed575ed76a5c6eaaf862ec8d39731947cdb864f0))
+* **kernels:** eliminate 16B local-memory spill in plan_radix_top_k ([#4373](https://github.com/kindlingai/tessera/issues/4373)) ([d3af8e7](https://github.com/kindlingai/tessera/commit/d3af8e7d63867a85b730215750b3089a0fdd921e))
+* **shard:** shard weight-shared looped MoE layers together under TP ([#4366](https://github.com/kindlingai/tessera/issues/4366)) ([52a841e](https://github.com/kindlingai/tessera/commit/52a841eb8dc8cd69abbd4230a7b725e884e485ae))
+
+
+### Performance
+
+* **cuda-int8,cuda-kernels:** fold per-128 a8 prep into hc_post_norm_inject ([#4374](https://github.com/kindlingai/tessera/issues/4374)) ([562d8d8](https://github.com/kindlingai/tessera/commit/562d8d81cf19c6b8849d616673c2b0430923536d))
+* **cuda-relu2:** add warp-split-K ds41_pmx4_gu_nar for narrow MXFP4 gate+up ([#4368](https://github.com/kindlingai/tessera/issues/4368)) ([72277f7](https://github.com/kindlingai/tessera/commit/72277f73aae18d8113dc58b42db9d7727cd94fc5))
+* **views:** run same-form allow in-place to halve guided logit scratch ([#4375](https://github.com/kindlingai/tessera/issues/4375)) ([17ab14e](https://github.com/kindlingai/tessera/commit/17ab14e51f304c1fc7ffefb2b2919e76ab8dff9e))
+
 ## [0.8.22](https://github.com/kindlingai/tessera/compare/v0.8.21...v0.8.22) (2026-12-24)
 
 
